@@ -1,0 +1,173 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+#i73bd {
+  color: black;
+  width: 175px;
+  height: 164px;
+}
+
+#ilmsg {
+  text-align: center;
+  background-color: rgba(0, 255, 11, 1);
+  position: relative;
+  bottom: 25px;
+}
+
+#idin9 {
+  color: black;
+  width: 320px;
+  height: 240px;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 130px;
+}
+
+#idin9-3 {
+  color: black;
+  width: 320px;
+  height: 240px;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 111px;
+}
+
+#i5xaf {
+  color: rgba(3, 123, 170, 1);
+}
+
+.gjs-plg-flex-column {
+  flex-grow: 1;
+}
+
+#ifs6k {
+  flex-basis: 33.33%;
+}
+
+#izvf5 {
+  flex-basis: 33.33%;
+}
+
+#inwsf {
+  flex-basis: 33.33%;
+}
+
+.gjs-plg-flex-row {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: nowrap;
+}
+
+#i1uoc {
+  width: 100%;
+}
+
+#i9pa77 {
+  padding: 10px;
+  position: relative;
+  left: 50px;
+}
+
+#ihpsc {
+  padding: 10px;
+  position: relative;
+}
+
+#ixo6d {
+  padding: 10px;
+  position: relative;
+}
+
+#iv0efu {
+  text-align: left;
+  position: relative;
+  top: 40px;
+  color: rgba(228, 56, 7, 1);
+}
+
+#idin9-3-2 {
+  color: black;
+  width: 320px;
+  height: 240px;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 128px;
+}
+
+#i7dmi4 {
+  color: black;
+  width: 195px;
+  height: 130px;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 998px;
+  position: relative;
+  bottom: 1250px;
+}
+
+#isfskf {
+  position: relative;
+  left: 150px;
+  background-color: rgba(20, 255, 0, 1);
+}
+
+#ivjsjk {
+  position: relative;
+  left: 880px;
+  background-color: rgba(36, 255, 0, 1);
+}
+
+#iw1bzl {
+  position: relative;
+  left: 490px;
+  background-color: rgba(12, 250, 0, 1);
+}
+
+#i83xkh {
+  color: rgba(133, 215, 48, 1);
+  position: relative;
+  left: 50px;
+}
